@@ -3,7 +3,7 @@
     "name": "Porches de Madera Baratos",
     "slug": "porches-de-madera-baratos",
     "owner": "biomaquinas",
-    "version": "3.2.3",
+    "version": "3.2.4",
     "orientation": "portrait",
     "userInterfaceStyle": "light",
     "backgroundColor": "#FAF4E8",
@@ -13,15 +13,13 @@
     },
     "android": {
       "package": "com.porchesdemaderabaratos.app",
-      "versionCode": 9,
+      "versionCode": 10,
       "permissions": [],
-      "adaptiveIcon": {
-        "backgroundColor": "#FAF4E8"
-      },
       "blockedPermissions": [
         "android.permission.READ_MEDIA_IMAGES",
         "android.permission.READ_MEDIA_VIDEO"
-      ]
+      ],
+      "icon": "./assets/icon.png"
     },
     "ios": {
       "bundleIdentifier": "com.porchesdemaderabaratos.app",
@@ -49,6 +47,7 @@
       "output": "static",
       "name": "Porches de Madera Baratos",
       "shortName": "Porches Madera"
-    }
+    },
+    "icon": "./assets/icon.png"
   }
 }
